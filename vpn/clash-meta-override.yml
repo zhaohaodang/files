@@ -42,3 +42,5 @@ rules+:
   - DOMAIN-SUFFIX,apps.apple.com,DIRECT
   - DOMAIN-SUFFIX,apple-mapkit.com,DIRECT
   - DOMAIN-SUFFIX,apple-dns.net,DIRECT
+  # 其他
+  - DOMAIN-SUFFIX,csbtv.com,DIRECT
